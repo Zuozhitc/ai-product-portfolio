@@ -13,6 +13,8 @@
 
 ## 浏览与本地运行
 
+[打开作品集网站](https://zuozhitc.github.io/ai-product-portfolio/)
+
 网站由 GitHub Pages 从 main 分支根目录发布。可在仓库 Settings → Pages 查看实际发布状态与地址。
 
 本地执行 `python -m http.server 8772 --bind 127.0.0.1`，打开 http://127.0.0.1:8772/ 。
