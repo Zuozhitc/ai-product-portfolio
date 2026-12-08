@@ -2,6 +2,12 @@
 
 目前是一名 AI 训练师，正在向 AI 产品经理方向发展。本作品集通过工作案例与个人项目，展示问题拆解、规则设计、AI 辅助实现和验证交付。
 
+## Language / 语言
+
+- [English portfolio — public website](https://zuozhitc.github.io/ai-product-portfolio/en/)
+- [中文作品集 — 公开网站](https://zuozhitc.github.io/ai-product-portfolio/)
+- [English source & running guide](en/README.md)
+
 ## 精选案例
 
 - 多平台回答采集自动化工具：任务拆解、异常设计与工具交付。
