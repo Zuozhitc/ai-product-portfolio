@@ -2,7 +2,7 @@
 
 [View the English portfolio](https://zuozhitc.github.io/ai-product-portfolio/en/) · [中文作品集](https://zuozhitc.github.io/ai-product-portfolio/)
 
-Seven case studies covering workflow automation, AI concept learning, reporting quality and product exploration. Each case distinguishes personal contribution, decisions, artifacts, evidence and remaining validation.
+Eight case studies covering workflow automation, AI concept learning, reporting quality and product exploration. Each case distinguishes personal contribution, decisions, artifacts, evidence and remaining validation.
 
 ## Run locally
 
@@ -19,3 +19,10 @@ No build or package installation is required. Fonts load from Google Fonts with 
 - `icon.svg`: site icon.
 
 Case deep links use `#case/tutor`, for example. Work cases are sanitized retrospectives; interface illustrations are conceptual redraws. Public code examples reconstruct mechanisms with synthetic data and do not expose internal tools or materials. Evidence links lead to the original artifacts, some of which are in Chinese.
+
+
+## Personal channel
+
+[Xiaozhi Talks Trends case](https://zuozhitc.github.io/ai-product-portfolio/en/#case/channel) · [Bilibili channel](https://space.bilibili.com/28641957)
+
+The English project index includes an independently operated, AI-assisted content channel, with direct links to representative Chinese-language videos. The public profile showed 22 videos on 9 December 2026; this dated output count is not a growth or commercial outcome claim.
