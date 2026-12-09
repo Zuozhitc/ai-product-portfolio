@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+One learning goal. Start with classification vs. regression. Keep the current goal visible.
+
+00:00:06.000 --> 00:00:12.000
+Ask for a follow-up explanation. Expand a prepared clarification without changing the learning topic.
+
+00:00:12.000 --> 00:00:18.000
+Park a related question. Save “How are inputs X and target Y different?” in the side-question list.
+
+00:00:18.000 --> 00:00:24.000
+Return to the main thread. The original goal stays in place. The saved branch remains visible for later.
+
+00:00:24.000 --> 00:00:30.000
+Continue the understanding check. Move to the fixed-choice checkpoint; the side question is still saved.
