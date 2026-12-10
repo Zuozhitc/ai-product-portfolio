@@ -18,4 +18,11 @@
   dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)close();}});
   dialog.addEventListener('close',()=>{if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true});});
   window.addEventListener('hashchange',sync);sync();
+
+  const backToTop = document.querySelector('.back-to-top');
+  const hero = document.querySelector('#home');
+  const heroObserver = new IntersectionObserver(([entry]) => {
+    backToTop.hidden = entry.boundingClientRect.bottom > 0;
+  });
+  heroObserver.observe(hero);
 })();
