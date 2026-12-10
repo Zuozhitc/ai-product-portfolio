@@ -28,3 +28,11 @@
 @media print{header,nav,.hero-art,.actions,.focus-strip,.filters,.closing,footer,.case-link,.project-art,.judgment{display:none!important}.wrap{max-width:none;padding:15px}.hero,.feature,.about{display:block}.section{padding-block:20px}dialog[open]{position:static;max-height:none;width:100%;max-width:none;box-shadow:none}.dialog-top{display:none}body:has(dialog[open]) main{display:none}}
 
 .about .inline-link{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.focus-strip .wrap{gap:24px}
+.focus-strip .eyebrow{color:var(--ink);font-size:.8rem;white-space:nowrap}
+.focus-strip .work-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1}
+.work-links a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 14px;border:1px solid #bfc8dc;border-radius:7px;background:var(--paper);font-size:.9rem;font-weight:600;line-height:1.4;text-align:center;transition:background .2s,border-color .2s,color .2s}
+.work-links a:hover{background:var(--blue);border-color:var(--blue);color:white}
+.work-links a:focus-visible{outline:3px solid #526dff;outline-offset:3px}
+.focus-strip .work-links a{display:flex}
+@media(max-width:720px){.focus-strip .wrap{gap:12px}.focus-strip .work-links{grid-template-columns:1fr 1fr;flex-basis:100%;width:100%;gap:10px}.work-links a{font-size:.9rem;min-height:48px}}
