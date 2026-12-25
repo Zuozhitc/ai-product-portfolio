@@ -15,7 +15,7 @@ window.PROJECTS = [
   tags:['Learning design','Question design','Feedback'],
   role:'I defined the learning flow, adapted the question bank and built the browser prototype with AI assistance.',
   metric:'3 lessons', metricLabel:'plus an extended practice library and after-class Q&A',
-  demoUrl:'https://zuozhitc.github.io/ai-learning-tutor/',
+  demoUrl:'https://zuozhitc.github.io/ai-learning-tutor/?lang=en',
   blocks:[
     ['Why I built it','As the first learner, I could follow a definition but struggled to apply it to a business question. I designed three lessons around a single customer scenario. Learners can ask for clarification, save a side question and finish the lesson before checking their understanding.'],
     ['A question that tests the reasoning','A model estimates a 0.73 probability that a customer will buy within 30 days. **Is this classification or regression?** The task is classification because the outcome is whether the customer buys. One distractor treats any decimal output as regression. The explanation directs learners back to what the model predicts.'],
@@ -25,8 +25,8 @@ window.PROJECTS = [
   ],
   boundary:'The public site is a static prototype with local progress storage, fixed answer keys and browser-based search. It runs without a live model or Python backend. The questions still need independent review and learner testing.',
   links:[
-    ['Open the three lessons (Chinese)','https://zuozhitc.github.io/ai-learning-tutor/#/'],
-    ['Explore after-class Q&A (Chinese)','https://zuozhitc.github.io/ai-learning-tutor/#/qa'],
+    ['Open the three lessons','https://zuozhitc.github.io/ai-learning-tutor/?lang=en#/'],
+    ['Explore after-class Q&A','https://zuozhitc.github.io/ai-learning-tutor/?lang=en#/qa'],
     ['Project repository','https://github.com/Zuozhitc/ai-learning-tutor'],
     ['Question design and sources (Chinese)','https://github.com/Zuozhitc/ai-learning-tutor/blob/main/docs/question-bank.md']
   ],
