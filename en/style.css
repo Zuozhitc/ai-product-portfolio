@@ -11,6 +11,18 @@
 .case-demo>p{font-size:.95rem;color:var(--muted);margin:12px 0 17px}
 .case-demo video{display:block;width:100%;height:auto;border-radius:6px;background:#152439}
 .case-demo .demo-caption{font-size:.8rem;line-height:1.7;margin-bottom:0}
+.case-demo .walkthrough {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.walkthrough summary {
+  color: var(--blue);
+  font-weight: 600;
+  cursor: pointer;
+}
+.walkthrough video { margin-top: 16px; }
+.walkthrough .demo-caption { margin: 12px 0 0; font-size: .875rem; color: var(--muted); }
 .demo-caption a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .boundary strong{display:inline}.boundary .boundary-title{display:block}
 .feature,.index-row{position:relative;transition:border-color .2s,box-shadow .2s}
