@@ -9,13 +9,13 @@ window.PROJECTS = [
 {
   id:'tutor', category:'personal', label:'Personal product', status:'Public prototype',
   selected:true, selectedOrder:3, visual:'tutor', demo:true,
-  title:'Zhixu: From AI Concepts to Product Decisions',
-  name:'Zhixu · AI Learning and Practice',
-  summary:'I built a learning prototype that connects short lessons with **66 practice questions across 22 topics**, from machine learning basics to product decisions.',
+  title:'Zhixu: Learning for AI Product Managers',
+  name:'Zhixu · AI Product Management',
+  summary:'I built Zhixu for people learning to become AI product managers. It offers three lessons and **66 practice questions across 22 topics** in English and Chinese. Learners practice turning business goals into AI tasks, choosing models and evaluating results.',
   tags:['Learning design','Question design','Feedback'],
   role:'I defined the learning flow, adapted the question bank and built the browser prototype with AI assistance.',
   metric:'3 lessons', metricLabel:'plus an extended practice library and after-class Q&A',
-  demoUrl:'https://zuozhitc.github.io/ai-learning-tutor/?lang=en',
+  demoUrl:'https://zuozhitc.github.io/ai-learning-tutor/web-prototype/dist/?lang=en#/practice',
   blocks:[
     ['Why I built it','As the first learner, I could follow a definition but struggled to apply it to a business question. I designed three lessons around a single customer scenario. Learners can ask for clarification, save a side question and finish the lesson before checking their understanding.'],
     ['A question that tests the reasoning','A model estimates a 0.73 probability that a customer will buy within 30 days. **Is this classification or regression?** The task is classification because the outcome is whether the customer buys. One distractor treats any decimal output as regression. The explanation directs learners back to what the model predicts.'],
@@ -25,8 +25,10 @@ window.PROJECTS = [
   ],
   boundary:'The public site is a static prototype with local progress storage, fixed answer keys and browser-based search. It runs without a live model or Python backend. The questions still need independent review and learner testing.',
   links:[
-    ['Open the three lessons','https://zuozhitc.github.io/ai-learning-tutor/?lang=en#/'],
-    ['Explore after-class Q&A','https://zuozhitc.github.io/ai-learning-tutor/?lang=en#/qa'],
+    ['Practice in English','https://zuozhitc.github.io/ai-learning-tutor/web-prototype/dist/?lang=en#/practice'],
+    ['Practice in Chinese (中文)','https://zuozhitc.github.io/ai-learning-tutor/web-prototype/dist/?lang=zh#/practice'],
+    ['Open the three lessons in English','https://zuozhitc.github.io/ai-learning-tutor/web-prototype/dist/?lang=en#/'],
+    ['Explore after-class Q&A in English','https://zuozhitc.github.io/ai-learning-tutor/web-prototype/dist/?lang=en#/qa'],
     ['Project repository','https://github.com/Zuozhitc/ai-learning-tutor'],
     ['Question design and sources (Chinese)','https://github.com/Zuozhitc/ai-learning-tutor/blob/main/docs/question-bank.md']
   ],
